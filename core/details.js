@@ -1445,7 +1445,7 @@
       [['Ejecutivo Call Center', t.ejecutivo_call]]
     ])+'</section>'+ '<section class="mg-detail-section"><h3>Diagnóstico</h3>'+grid([
       ['Estatus inicial', t.estatus_equipo_ir || t.eqi], ['Estatus final', t.estatus_equipo_final || t.eqf], ['Responsabilidad', t.responsabilidad || t.res],
-      ['Causa falla', t.causa_falla || t.caf]
+      ['Causa falla', t.causa_falla || t.caf], ['Zona de falla', t.zona_de_falla]
     ])+'</section>'+ '<section class="mg-detail-section"><h3>Descripción y cierre</h3>'+grid([
       ['Descripción', t.descripcion || t.asu], ['Causa', t.causa || t.cau],
       ['Acción en cierre', t.accion_en_cierre || t.acc]
