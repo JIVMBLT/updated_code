@@ -3,7 +3,7 @@
 - Integración: INT-11
 - Versión: v001
 - Repositorio / rama: `JIVMBLT/updated_code` · `main`
-- SHA del commit final: `PENDIENTE_SHA`
+- SHA del commit final: `0f5d8f6ea7e44c24eb6fe6207018b96ce93f29e0`
 - Estado final: **COMPLETADA** (alcance parcial acordado: secciones 1 y 2; la sección 3 se trabaja en una versión posterior)
 
 ## Objetivo solicitado
