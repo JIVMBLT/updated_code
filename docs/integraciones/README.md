@@ -15,3 +15,4 @@ Registro de integraciones realizadas bajo la Norma Final de Trabajo (repositorio
 | INT-9 | Instalaciones | ProgramacionPersonal | v001 | COMPLETADA | `integracion9_Instalaciones_ProgramacionPersonal_v001.md` |
 | INT-9 | Instalaciones | ProgramacionPersonal | v002 | COMPLETADA | `integracion9_Instalaciones_ProgramacionPersonal_v002.md` |
 | INT-10 | Fotografías | CatalogoGeneralMapaEstados | v001 | COMPLETADA | `integracion10_Fotografias_CatalogoGeneralMapaEstados_v001.md` |
+| INT-11 | Tickets | DetalleOrdenCampos | v001 | COMPLETADA | `integracion11_Tickets_DetalleOrdenCampos_v001.md` |

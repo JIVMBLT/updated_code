@@ -141,7 +141,7 @@
         .mg-detail-head-copy{min-width:0}.mg-detail-head h2{font-size:18px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mg-detail-head p{margin:3px 0 0;color:rgba(255,255,255,.76);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
         .mg-detail-body{padding:16px;overflow:visible;background:#F8FAFC}
         body.mg-installation-project-detail .mg-detail-body{padding-top:14px}
-        .mg-detail-section{background:#fff;border:1px solid rgba(13,46,110,.18);border-radius:12px;margin-bottom:14px;overflow:hidden}.mg-detail-section h3{margin:0;padding:10px 14px;background:#EFF6FF;color:#0D2E6E;font-size:13px}.mg-detail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0}.mg-field{padding:10px 12px;border-right:1px solid #EEF2FF;border-bottom:1px solid #EEF2FF}.mg-field label{display:block;font-size:10px;color:#64748B;text-transform:uppercase;font-weight:700;margin-bottom:3px}.mg-field span{font-size:12px;color:#1E293B}.mg-table-wrap{overflow:auto}.mg-table{width:100%;border-collapse:collapse;min-width:760px}.mg-table th{background:#0D2E6E;color:#fff;text-align:left;font-size:11px;padding:8px}.mg-table td{font-size:12px;padding:8px;border-bottom:1px solid #E2E8F0;color:#334155}.mg-link{border:0;background:transparent;color:#1B4FD8;text-decoration:underline;cursor:pointer;font:inherit;padding:0}.mg-empty{padding:18px;text-align:center;color:#64748B}
+        .mg-detail-section{background:#fff;border:1px solid rgba(13,46,110,.18);border-radius:12px;margin-bottom:14px;overflow:hidden}.mg-detail-section h3{margin:0;padding:10px 14px;background:#EFF6FF;color:#0D2E6E;font-size:13px}.mg-detail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0}.mg-detail-row{display:grid;gap:0}.mg-detail-row .mg-field{min-width:0;overflow-wrap:anywhere}.mg-detail-row .mg-field:last-child{border-right:0}.mg-field{padding:10px 12px;border-right:1px solid #EEF2FF;border-bottom:1px solid #EEF2FF}.mg-field label{display:block;font-size:10px;color:#64748B;text-transform:uppercase;font-weight:700;margin-bottom:3px}.mg-field span{font-size:12px;color:#1E293B}.mg-table-wrap{overflow:auto}.mg-table{width:100%;border-collapse:collapse;min-width:760px}.mg-table th{background:#0D2E6E;color:#fff;text-align:left;font-size:11px;padding:8px}.mg-table td{font-size:12px;padding:8px;border-bottom:1px solid #E2E8F0;color:#334155}.mg-link{border:0;background:transparent;color:#1B4FD8;text-decoration:underline;cursor:pointer;font:inherit;padding:0}.mg-empty{padding:18px;text-align:center;color:#64748B}
 
         .mg-company-block{background:#fff;border:1px solid rgba(13,46,110,.18);border-radius:14px;margin-bottom:16px;overflow:hidden;box-shadow:0 6px 18px rgba(15,23,42,.05)}
         .mg-company-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;color:#fff}.mg-company-head h3{margin:0;font-size:14px}.mg-company-head p{margin:3px 0 0;font-size:11px;color:rgba(255,255,255,.78)}
@@ -203,7 +203,7 @@
         @media(max-width:1100px){.mg-ticket-layout{grid-template-columns:minmax(0,1fr) 290px}}
         @media(max-width:900px){.mg-ticket-layout{grid-template-columns:1fr;height:auto}.mg-ticket-main{overflow:visible}.mg-ticket-side{grid-template-rows:360px auto;overflow:visible}}
         @media(max-width:900px){.mg-project-overview{grid-template-columns:1fr}.mg-project-cover{height:210px}.mg-chart-grid{grid-template-columns:1fr}.mg-project-kpis.cols-3,.mg-project-kpis.cols-4{grid-template-columns:repeat(2,minmax(0,1fr))}.mg-project-rings{grid-template-columns:1fr}.mg-equipment-kpis.cols-5,.mg-equipment-kpis.cols-4{grid-template-columns:repeat(2,minmax(0,1fr))}.mg-equipment-kpis.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.mg-equipment-charts{grid-template-columns:1fr}.mg-service-months{grid-template-columns:repeat(2,minmax(0,1fr))}}
-        @media(max-width:760px){.mg-ticket-side{grid-template-rows:330px auto}.mg-ticket-layout{min-height:0}.mg-detail-view{padding:0}.mg-detail-head{border-radius:0;padding:12px;align-items:flex-start}.mg-detail-head h2{font-size:16px}.mg-detail-body{padding:10px}.mg-detail-grid{grid-template-columns:1fr}.mg-table{min-width:680px}.mg-equipment-kpis.cols-5,.mg-equipment-kpis.cols-4,.mg-equipment-kpis.cols-2{grid-template-columns:1fr}.mg-service-months{grid-template-columns:repeat(2,minmax(0,1fr))}}
+        @media(max-width:760px){.mg-ticket-side{grid-template-rows:330px auto}.mg-ticket-layout{min-height:0}.mg-detail-view{padding:0}.mg-detail-head{border-radius:0;padding:12px;align-items:flex-start}.mg-detail-head h2{font-size:16px}.mg-detail-body{padding:10px}.mg-detail-grid{grid-template-columns:1fr}.mg-detail-row .mg-field{padding:8px 8px}.mg-table{min-width:680px}.mg-equipment-kpis.cols-5,.mg-equipment-kpis.cols-4,.mg-equipment-kpis.cols-2{grid-template-columns:1fr}.mg-service-months{grid-template-columns:repeat(2,minmax(0,1fr))}}
       `;
       document.head.appendChild(css);
     }
@@ -260,6 +260,8 @@
     if(type === 'equipo-critico') return openEquipoCritico(id, payload && payload.options);
     show('Detalle', 'Mantto Gestor', '<div class="mg-empty">No se indicó un detalle válido.</div>');
   }
+  // [CLAUDE | 2026-12-19 | Ticket detalle] Cuadricula por renglones: cada renglon es un arreglo de campos y se divide en tantas columnas como campos tenga.
+  function rowGrid(rows){ return '<div class="mg-detail-rows">'+rows.map(row=>'<div class="mg-detail-row" style="grid-template-columns:repeat('+row.length+',minmax(0,1fr))">'+row.map(([k,v])=>'<div class="mg-field"><label>'+esc(k)+'</label><span>'+esc(v)+'</span></div>').join('')+'</div>').join('')+'</div>'; }
   function grid(items){ return '<div class="mg-detail-grid">'+items.map(([k,v])=>'<div class="mg-field"><label>'+esc(k)+'</label><span>'+esc(v)+'</span></div>').join('')+'</div>'; }
 
   function renderIdentifierVisual(codes, text, options){
@@ -1427,22 +1429,25 @@
   function ticketMainHtml(t, ticketId){
     const equipo = t.codigo_equipo || t.cod || t.equipo || '';
     const proyecto = t.proyecto || t.pro || '';
-    return '<section class="mg-detail-section"><h3>Datos generales</h3>'+grid([
-      ['Ticket', t.ticket || t.n || ticketId], ['Folio', t.folio], ['Estado ticket', t.estado_ticket || t.estado || t.et],
-      ['Proyecto', proyecto ? '<button class="mg-link" data-proyecto="'+esc(proyecto)+'">'+esc(projectNameDisplay(proyecto))+'</button>' : '—'],
-      ['Equipo', equipo ? '<button class="mg-link" data-equipo="'+esc(equipo)+'">'+esc(equipo)+'</button>' : '—'],
-      ['Zona', t.zona || t.zon], ['Ciudad', t.ciudad], ['Prioridad', t.prioridad || t.pri]
-    ])+'</section>'+ '<section class="mg-detail-section"><h3>Reporte y atención</h3>'+grid([
-      ['Fecha reporte', fmtDate(t.fecha_reporte || t.fr)], ['Hora reporte', t.h_reporte || t.hr], ['Fecha llegada', fmtDate(t.fecha_llegada || t.fl)],
-      ['Hora llegada', t.h_llegada || t.hl], ['Fecha cierre', fmtDate(t.fecha_cierre || t.fs)], ['Hora solución', t.h_solucion || t.hs],
-      ['Técnico', t.tecnico || t.tec], ['Supervisor', t.supervisor || t.sup], ['Persona que atiende', t.persona_que_atiende || t.persona_atiende],
-      ['Ejecutivo Call Center', t.ejecutivo_call]
+    return '<section class="mg-detail-section"><h3>Datos generales</h3>'+rowGrid([
+      [['Ticket', t.ticket || t.n || ticketId], ['Folio', t.folio], ['Estado ticket', t.estado_ticket || t.estado || t.et]],
+      [['Proyecto', proyecto ? '<button class="mg-link" data-proyecto="'+esc(proyecto)+'">'+esc(projectNameDisplay(proyecto))+'</button>' : '—'],
+       ['Equipo', equipo ? '<button class="mg-link" data-equipo="'+esc(equipo)+'">'+esc(equipo)+'</button>' : '—']],
+      [['Tipo equipo', t.tipo_equipo || t.prd], ['Referencia zona operativa', t.referencia_en_zona_operativa || t.ref]],
+      [['Zona', t.zona || t.zon], ['Ciudad', t.ciudad], ['Prioridad', t.prioridad || t.pri]]
+    ])+'</section>'+ '<section class="mg-detail-section"><h3>Reporte y atención</h3>'+rowGrid([
+      [['Fecha reporte', fmtDate(t.fecha_reporte || t.fr)], ['Hora reporte', t.h_reporte || t.hr]],
+      [['Fecha llegada', fmtDate(t.fecha_llegada || t.fl)], ['Hora llegada', t.h_llegada || t.hl], ['Tiempo llegada', t.tiempo_llegada ?? t.tll]],
+      [['Fecha cierre', fmtDate(t.fecha_cierre || t.fs)], ['Hora cierre', t.h_solucion || t.hs], ['Tiempo solución', t.tiempo_solucion ?? t.tso]],
+      [['Técnico', t.tecnico || t.tec], ['SLA / excede', t.ticket_excede || t.xat]],
+      [['Supervisor', t.supervisor || t.sup]],
+      [['Persona que atiende', t.persona_que_atiende || t.persona_atiende]],
+      [['Ejecutivo Call Center', t.ejecutivo_call]]
     ])+'</section>'+ '<section class="mg-detail-section"><h3>Diagnóstico</h3>'+grid([
       ['Estatus inicial', t.estatus_equipo_ir || t.eqi], ['Estatus final', t.estatus_equipo_final || t.eqf], ['Responsabilidad', t.responsabilidad || t.res],
-      ['Causa falla', t.causa_falla || t.caf], ['Tiempo llegada', t.tiempo_llegada ?? t.tll], ['Tiempo solución', t.tiempo_solucion ?? t.tso],
-      ['Tipo equipo', t.tipo_equipo || t.prd], ['SLA / excede', t.ticket_excede || t.xat]
+      ['Causa falla', t.causa_falla || t.caf]
     ])+'</section>'+ '<section class="mg-detail-section"><h3>Descripción y cierre</h3>'+grid([
-      ['Referencia zona operativa', t.referencia_en_zona_operativa || t.ref], ['Descripción', t.descripcion || t.asu], ['Causa', t.causa || t.cau],
+      ['Descripción', t.descripcion || t.asu], ['Causa', t.causa || t.cau],
       ['Acción en cierre', t.accion_en_cierre || t.acc]
     ])+'</section>';
   }
